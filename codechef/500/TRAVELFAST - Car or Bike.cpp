@@ -1,21 +1,12 @@
-#include <iostream>
-using namespace std;
+# cook your dish here
+t = int(input())
 
-int main() {
-    int T;
-    cin >> T;
+for _ in range(t):
+    x, y = map(int, input().split())
 
-    while (T--) {
-        int X, Y;
-        cin >> X >> Y;
-
-        if (X < Y)
-            cout << "BIKE" << endl;
-        else if (Y < X)
-            cout << "CAR" << endl;
-        else
-            cout << "SAME" << endl;
-    }
-
-    return 0;
-}
+    if x < y:
+        print("BIKE")
+    elif y < x:
+        print("CAR")
+    else:
+        print("SAME")
