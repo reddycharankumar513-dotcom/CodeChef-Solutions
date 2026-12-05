@@ -1,19 +1,10 @@
-#include <iostream>
-using namespace std;
+# cook your dish here
+t = int(input())
 
-int main() {
-    int T;
-    cin >> T;
+for _ in range(t):
+    x = int(input())
 
-    while (T--) {
-        int X;
-        cin >> X;
-
-        if (X <= 50)
-            cout << "LEFT\n";
-        else
-            cout << "RIGHT\n";
-    }
-
-    return 0;
-}
+    if (x - 1) <= (100 - x):
+        print("LEFT")
+    else:
+        print("RIGHT")
