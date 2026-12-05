@@ -1,10 +1,20 @@
-# cook your dish here
-T = int(input())
+#include <iostream>
+#include <algorithm>
+using namespace std;
 
-for _ in range(T):
-    A, B, C = map(int, input().split())
+int main() {
+    int T;
+    cin >> T;
 
-    if max(A, C) <= B:
-        print("Yes")
-    else:
-        print("No")
+    while (T--) {
+        int A, B, C;
+        cin >> A >> B >> C;
+
+        if (max(A, C) <= B)
+            cout << "Yes\n";
+        else
+            cout << "No\n";
+    }
+
+    return 0;
+}
