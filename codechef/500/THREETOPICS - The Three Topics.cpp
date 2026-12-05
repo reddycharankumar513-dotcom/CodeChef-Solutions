@@ -1,14 +1,7 @@
-#include <iostream>
-using namespace std;
+# cook your dish here
+A, B, C, X = map(int, input().split())
 
-int main() {
-    int A, B, C, X;
-    cin >> A >> B >> C >> X;
-
-    if (X == A || X == B || X == C)
-        cout << "Yes\n";
-    else
-        cout << "No\n";
-
-    return 0;
-}
+if X == A or X == B or X == C:
+    print("Yes")
+else:
+    print("No")
