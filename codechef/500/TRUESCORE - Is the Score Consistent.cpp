@@ -1,20 +1,11 @@
-#include <iostream>
-using namespace std;
+# cook your dish here
+t = int(input())
 
-int main() {
-    int T;
-    cin >> T;
+for _ in range(t):
+    A, B = map(int, input().split())
+    C, D = map(int, input().split())
 
-    while (T--) {
-        int A, B, C, D;
-        cin >> A >> B;
-        cin >> C >> D;
-
-        if (C >= A && D >= B)
-            cout << "POSSIBLE\n";
-        else
-            cout << "IMPOSSIBLE\n";
-    }
-
-    return 0;
-}
+    if C >= A and D >= B:
+        print("POSSIBLE")
+    else:
+        print("IMPOSSIBLE")
