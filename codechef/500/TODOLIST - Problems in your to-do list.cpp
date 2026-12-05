@@ -1,26 +1,8 @@
-#include <iostream>
-using namespace std;
+# cook your dish here
+T = int(input())
 
-int main() {
-    int T;
-    cin >> T;
+for _ in range(T):
+    N = int(input())
+    difficulties = list(map(int, input().split()))
 
-    while (T--) {
-        int N;
-        cin >> N;
-
-        int count = 0;
-
-        for (int i = 0; i < N; i++) {
-            int d;
-            cin >> d;
-
-            if (d >= 1000)
-                count++;
-        }
-
-        cout << count << '\n';
-    }
-
-    return 0;
-}
+    print(sum(d >= 1000 for d in difficulties))
