@@ -1,22 +1,13 @@
-#include <iostream>
-using namespace std;
+# cook your dish here
+T = int(input())
 
-int main() {
-    int T;
-    cin >> T;
+for _ in range(T):
+    P, Q, R, S = map(int, input().split())
 
-    while (T--) {
-        int P, Q, R, S;
-        cin >> P >> Q >> R >> S;
-
-        if (P > Q + R + S ||
-            Q > P + R + S ||
-            R > P + Q + S ||
-            S > P + Q + R)
-            cout << "YES\n";
-        else
-            cout << "NO\n";
-    }
-
-    return 0;
-}
+    if (P > Q + R + S or
+        Q > P + R + S or
+        R > P + Q + S or
+        S > P + Q + R):
+        print("YES")
+    else:
+        print("NO")
