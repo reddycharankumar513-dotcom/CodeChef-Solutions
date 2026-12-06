@@ -1,23 +1,10 @@
-#include <iostream>
-using namespace std;
-
-int reverseNum(int n){
-    int res = 0;
-    while(n > 0){
-        int d = n % 10;
-        res = res * 10 + d;
-        n /= 10;
-    }
-    return res;
-}
-
-int main() {
-    int t;
-    cin >> t;
-    while(t--){
-        int n;
-        cin >> n;
-        cout << reverseNum(n) << endl;
-    }
-    return 0;
-}
+# cook your dish here
+T= int(input())
+for i in range(T):
+    rev=0
+    n=int(input())
+    while(n):
+        remainder=n%10
+        rev=rev*10+remainder
+        n=int(n/10)
+    print(rev)
