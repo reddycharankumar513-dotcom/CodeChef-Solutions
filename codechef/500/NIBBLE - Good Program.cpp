@@ -1,20 +1,8 @@
-#include <bits/stdc++.h>
-using namespace std;
-
-int main() {
-	// your code goes here
-    int t,n;
-    cin >> t;
-    while(t--)
-    {
-        cin >> n;
-        if(n % 4 == 0)
-        {
-            cout << "Good" << endl;
-        }
-        else
-        {
-            cout << "Not Good" << endl;
-        }
-    }
-}
+# cook your dish here
+t=int(input())
+for i in range(t):
+    x=int(input())
+    if x%4==0:
+        print("Good")
+    else:
+        print("Not Good")
