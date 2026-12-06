@@ -1,4 +1,24 @@
-# cook your dish here
-for _ in range(int(input())):
-    a,b = map(int,input().split())
-    print("First") if (2*a)>b else print("second") if (2*a)<b else print("Any")
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+	// your code goes here
+    int a,b,t;
+    std::cin >> t;
+    while(t--)
+    {
+        cin >> a >> b;
+        if((10 * a) > (5 * b))
+        {
+            std::cout << "FIRST" << std::endl;
+        }
+        else if((10 * a) < (5 * b))
+        {
+            cout << "SECOND" << endl;
+        }
+        else
+        {
+            cout << "ANY" << endl;
+        }
+    }
+}
