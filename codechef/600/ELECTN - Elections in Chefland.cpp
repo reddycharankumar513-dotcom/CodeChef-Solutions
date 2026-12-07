@@ -1,10 +1,19 @@
-# cook your dish here
-t=int(input())
-for i in range(t):
-    n,x=map(int,input().split())
-    a=list(map(int,input().split()))
-    counter=0
-    for j in a:
-        if j>=x:
-            counter+=1
-    print(counter)
+#include <iostream>
+using namespace std;
+
+int main() {
+    int T;
+    cin >> T;
+    while (T--) {
+        int N, X;
+        cin >> N >> X;
+        int count = 0;
+        for (int i = 0; i < N; i++) {
+            int age;
+            cin >> age;
+            if (age >= X) count++;
+        }
+        cout << count << endl;
+    }
+    return 0;
+}
