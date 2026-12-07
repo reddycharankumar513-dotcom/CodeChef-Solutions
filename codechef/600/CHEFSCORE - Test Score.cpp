@@ -1,16 +1,20 @@
-for  _ in range(int(input())):
-    N,X,Y=map(int,input().split(' '))
-    
-    SCORE=0
-    i=1
-    while i<=N:
-        
-        if X*i==Y:
-            SCORE=Y 
-        i+=1
-    
-    if SCORE==Y:
-        print("YES")
-        
-    elif SCORE==0:
-        print("NO")
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+	// your code goes here
+    int x,y,n,t;
+    std::cin >> t;
+    while(t--)
+    {
+        cin >> n >> x >> y;
+        if(y % x == 0 && y/x <= n)
+        {
+            std::cout << "YES" << std::endl;
+        }
+        else
+        {
+            cout << "NO" << endl;
+        }
+    }
+}
