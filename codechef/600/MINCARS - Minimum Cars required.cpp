@@ -1,4 +1,14 @@
-# cook your dish here
-for _ in range(int(input())):
-    n=int(input())
-    print(int(n/4)) if (n%4==0) else print(int((n/4)+1))
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+	// your code goes here
+    int n,t;
+    std::cin >> t;
+    while(t--)
+    {
+        cin >> n;
+        int cars = (n + 3)/4;
+        std::cout << cars << std::endl;
+    }
+}
