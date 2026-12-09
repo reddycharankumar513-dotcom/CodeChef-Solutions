@@ -1,13 +1,7 @@
-#include <bits/stdc++.h>
-using namespace std;
-
-int main() {
-	// your code goes here
-    int x,y,t;
-    cin >> t;
-    while(t--)
-    {
-        cin >> x >> y;
-        cout << abs(x - y) << endl;
-    }
-}
+# cook your dish here
+# cook your dish here
+t=int(input())
+while t>0:
+    a,b=map(int,input().split())
+    print(abs(a-b))
+    t-=1
