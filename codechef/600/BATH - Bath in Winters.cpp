@@ -1,13 +1,7 @@
-#include <bits/stdc++.h>
-using namespace std;
-
-int main() {
-	// your code goes here
-    int t,x,y;
-    cin >> t;
-    while(t--)
-    {
-        cin >> x >> y;
-        cout << (x / (2*y)) << endl;
-    }
-}
+# cook your dish here
+# cook your dish here
+t=int(input())
+while t>0:
+    a,b=map(int,input().split())
+    print(a//(2*b))
+    t-=1
