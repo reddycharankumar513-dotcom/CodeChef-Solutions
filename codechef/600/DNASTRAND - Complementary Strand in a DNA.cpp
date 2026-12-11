@@ -1,16 +1,31 @@
-# cook your dish here
-T = int(input())
+#include <iostream>
+#include <string>
+using namespace std;
 
-for _ in range(T):
-    N = int(input())
-    S = input().strip()
+int main() {
+    int T;
+    cin >> T;
 
-    complement = {
-        'A': 'T',
-        'T': 'A',
-        'C': 'G',
-        'G': 'C'
+    while (T--) {
+        int N;
+        string S;
+        cin >> N >> S;
+
+        string ans = "";
+
+        for (char ch : S) {
+            if (ch == 'A')
+                ans += 'T';
+            else if (ch == 'T')
+                ans += 'A';
+            else if (ch == 'C')
+                ans += 'G';
+            else if (ch == 'G')
+                ans += 'C';
+        }
+
+        cout << ans << "\n";
     }
 
-    ans = ''.join(complement[ch] for ch in S)
-    print(ans)
+    return 0;
+}
