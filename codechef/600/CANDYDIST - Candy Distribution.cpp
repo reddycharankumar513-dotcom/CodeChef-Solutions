@@ -1,19 +1,10 @@
-#include <iostream>
-using namespace std;
+# cook your dish here
+T = int(input())
 
-int main() {
-    int T;
-    cin >> T;
+for _ in range(T):
+    N, M = map(int, input().split())
 
-    while (T--) {
-        int N, M;
-        cin >> N >> M;
-
-        if (N % M == 0 && (N / M) % 2 == 0)
-            cout << "Yes" << endl;
-        else
-            cout << "No" << endl;
-    }
-
-    return 0;
-}
+    if N % M == 0 and (N // M) % 2 == 0:
+        print("Yes")
+    else:
+        print("No")
