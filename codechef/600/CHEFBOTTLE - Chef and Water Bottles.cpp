@@ -1,16 +1,6 @@
-#include <iostream>
-using namespace std;
+# cook your dish here
+T = int(input())
 
-int main() {
-    int T;
-    cin >> T;
-
-    while (T--) {
-        int N, X, K;
-        cin >> N >> X >> K;
-
-        cout << min(N, K / X) << endl;
-    }
-
-    return 0;
-}
+for _ in range(T):
+    N, X, K = map(int, input().split())
+    print(min(N, K // X))
