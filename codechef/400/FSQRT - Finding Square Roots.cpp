@@ -1,8 +1,17 @@
-# cook your dish here
-import math
+#include <iostream>
+#include <cmath>
+using namespace std;
 
-T = int(input())
+int main() {
+    int T;
+    cin >> T;
 
-for _ in range(T):
-    N = int(input())
-    print(int(math.sqrt(N)))
+    while (T--) {
+        int N;
+        cin >> N;
+
+        cout << (int)sqrt(N) << endl;
+    }
+
+    return 0;
+}
