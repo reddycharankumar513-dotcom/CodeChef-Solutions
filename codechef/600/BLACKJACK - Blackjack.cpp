@@ -1,12 +1,21 @@
-# cook your dish here
-T = int(input())
+#include <iostream>
+using namespace std;
 
-for _ in range(T):
-    A, B = map(int, input().split())
+int main() {
+    int T;
+    cin >> T;
 
-    C = 21 - (A + B)
+    while (T--) {
+        int A, B;
+        cin >> A >> B;
 
-    if 1 <= C <= 10:
-        print(C)
-    else:
-        print(-1)
+        int C = 21 - (A + B);
+
+        if (C >= 1 && C <= 10)
+            cout << C << endl;
+        else
+            cout << -1 << endl;
+    }
+
+    return 0;
+}
