@@ -1,19 +1,10 @@
-#include <iostream>
-using namespace std;
+# cook your dish here
+T = int(input())
 
-int main() {
-    int T;
-    cin >> T;
+for _ in range(T):
+    X, Y, Z = map(int, input().split())
 
-    while (T--) {
-        int X, Y, Z;
-        cin >> X >> Y >> Z;
+    breaks = (X - 1) // 3
+    total_time = X * Y + breaks * Z
 
-        int breaks = (X - 1) / 3;
-        int totalTime = X * Y + breaks * Z;
-
-        cout << totalTime << endl;
-    }
-
-    return 0;
-}
+    print(total_time)
