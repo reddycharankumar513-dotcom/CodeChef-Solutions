@@ -1,21 +1,12 @@
-#include <iostream>
-using namespace std;
+# cook your dish here
+t = int(input())
 
-int main() {
-    int T;
-    cin >> T;
+for _ in range(t):
+    w, x, y, z = map(int, input().split())
 
-    while (T--) {
-        long long W, X, Y, Z;
-        cin >> W >> X >> Y >> Z;
-
-        if (W == X || W == Y || W == Z ||
-            W == X + Y || W == Y + Z ||
-            W == X + Z || W == X + Y + Z)
-            cout << "YES\n";
-        else
-            cout << "NO\n";
-    }
-
-    return 0;
-}
+    if (w == x or w == y or w == z or
+        w == x + y or w == y + z or
+        w == x + z or w == x + y + z):
+        print("YES")
+    else:
+        print("NO")
