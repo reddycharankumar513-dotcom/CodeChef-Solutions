@@ -1,6 +1,16 @@
-# cook your dish here
-t = int(input())
+#include <iostream>
+using namespace std;
 
-for _ in range(t):
-    x, y = map(int, input().split())
-    print(x // y)
+int main() {
+    int t;
+    cin >> t;
+
+    while (t--) {
+        int x, y;
+        cin >> x >> y;
+
+        cout << x / y << endl;
+    }
+
+    return 0;
+}
