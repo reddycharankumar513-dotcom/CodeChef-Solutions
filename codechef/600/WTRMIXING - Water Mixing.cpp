@@ -1,22 +1,12 @@
-#include <iostream>
-using namespace std;
+# cook your dish here
+t = int(input())
 
-int main() {
-    int T;
-    cin >> T;
+for _ in range(t):
+    A, B, X, Y = map(int, input().split())
 
-    while (T--) {
-        int A, B, X, Y;
-        cin >> A >> B >> X >> Y;
+    diff = B - A
 
-        int diff = B - A;
-
-        if ((diff >= 0 && diff <= X) ||
-            (diff < 0 && -diff <= Y))
-            cout << "YES\n";
-        else
-            cout << "NO\n";
-    }
-
-    return 0;
-}
+    if (diff >= 0 and diff <= X) or (diff < 0 and -diff <= Y):
+        print("YES")
+    else:
+        print("NO")
