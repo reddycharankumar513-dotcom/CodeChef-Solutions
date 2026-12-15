@@ -1,21 +1,12 @@
-#include <iostream>
-using namespace std;
+# cook your dish here
+t = int(input())
 
-int main() {
-    int T;
-    cin >> T;
+for _ in range(t):
+    p, q = map(int, input().split())
 
-    while (T--) {
-        int P, Q;
-        cin >> P >> Q;
+    block = (p + q) // 2
 
-        int block = (P + Q) / 2;
-
-        if (block % 2 == 0)
-            cout << "Alice\n";
-        else
-            cout << "Bob\n";
-    }
-
-    return 0;
-}
+    if block % 2 == 0:
+        print("Alice")
+    else:
+        print("Bob")
